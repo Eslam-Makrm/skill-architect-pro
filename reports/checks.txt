@@ -1,0 +1,17 @@
+skill-architect-pro/LICENSE
+skill-architect-pro/SKILL.md
+skill-architect-pro/references/build.md
+skill-architect-pro/references/discover.md
+skill-architect-pro/references/evaluate.md
+skill-architect-pro/scripts/package.py
+PASS roundtrip and CRC
+PASS reject .env
+PASS reject evals/a
+PASS reject x.pem
+PASS reject sub/key.key
+PASS reject x.zip
+PASS reject node_modules/a
+PASS reject link
+PASS no overwrite
+PASS invalid header
+PASS license, references, requirements and local README links

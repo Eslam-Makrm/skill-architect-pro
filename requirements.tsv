@@ -1,0 +1,31 @@
+id	feature	location	case	status
+R01	Claude environments	references/build.md	D17	unrun
+R02	Adaptive interview	references/discover.md	D2	unrun
+R03	Approved autonomy	SKILL.md	D8	unrun
+R04	Language	SKILL.md	D1	unrun
+R05	Claude only	SKILL.md	D2	unrun
+R06	Broad research	references/discover.md	D11	unrun
+R07	Report and approval	SKILL.md	D6	unrun
+R08	Challenge assumptions	references/discover.md	D12	unrun
+R09	Hidden requirements	references/discover.md	D1	unrun
+R10	Advanced evaluation	references/evaluate.md	D13	unrun
+R11	Architecture	references/build.md	D7	unrun
+R12	Integrations	references/build.md	D8	unrun
+R13	Offline choice	SKILL.md	D3	unrun
+R14	Iteration	references/evaluate.md	D15	unrun
+R15	Delivery	references/build.md	D7	unrun
+R16	Self upgrade	SKILL.md	D14	unrun
+R17	Experience question	references/discover.md	D2	unrun
+R18	Discovery	SKILL.md	D1	unrun
+R19	Interactive help	references/build.md	D16	unrun
+R20	Feasibility	references/discover.md	D8	unrun
+R21	Prototype	references/build.md	D7	unrun
+R22	Complexity	references/build.md	D7	unrun
+R23	Evidence	references/discover.md	D11	unrun
+R24	Failure log	references/evaluate.md	D15	unrun
+R25	Independent testing	references/evaluate.md	D13	unrun
+R26	Privacy	references/build.md	D10	unrun
+R27	Dual delivery	references/build.md	D7	unrun
+R28	Capabilities	SKILL.md	D17	unrun
+R29	Traceability	references/discover.md	D7	unrun
+R30	Follow-up	references/evaluate.md	D15	unrun

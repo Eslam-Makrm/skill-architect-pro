@@ -1,0 +1,25 @@
+split	lang	expected	prompt
+train	ar	1	اعمل لي سكيل على كلود لمراجعة عروض الأسعار
+train	en	1	Find a Claude skill for invoicing
+train	ar	0	اكتب عرض سعر
+train	en	0	Explain the term soft skills
+train	en	1	Merge two SKILL.md workflows
+train	ar	1	راجع سكيل كلود دي
+train	en	0	Merge these PDFs
+train	ar	0	راجع ملف المبيعات
+train	en	1	Upgrade my Claude skill
+train	ar	1	طوّر سكيل التقارير
+train	en	0	Improve my interview skills
+train	ar	0	ايه هو كلود؟
+validation	ar	1	قارن أداء سكيلين كلود
+validation	en	1	Benchmark two Claude skills
+validation	ar	0	قارن بين نموذجين ذكاء اصطناعي
+validation	en	0	Benchmark these Python functions
+validation	ar	1	ساعدني أكتشف سكيلز كلود تنفع لشركتي
+validation	en	1	Which Claude skills could automate our workflow?
+validation	ar	0	اقترح مهارات لموظف جديد
+validation	en	0	Identify gaps in my resume
+final	ar	1	ليه سكيل كلود بتاعتي مش بتتفعّل؟
+final	en	1	Fix the trigger description of my Claude Skill
+final	ar	0	ليه ملف إكسل مش بيفتح؟
+final	en	0	Debug a database trigger
